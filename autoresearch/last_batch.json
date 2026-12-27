@@ -1,0 +1,221 @@
+{
+  "next_run": 10,
+  "batch": [
+    "compose:T06",
+    "compose:T07",
+    "reply:commitment_mixed",
+    "compose:T01",
+    "compose:T02",
+    "compose:T05"
+  ],
+  "newly_sampled": [
+    "compose:T01",
+    "compose:T02",
+    "compose:T05"
+  ],
+  "validation_items": [
+    "compose:T06",
+    "compose:T07",
+    "reply:commitment_mixed"
+  ],
+  "prompt_word_count": 547,
+  "llm_stats": {
+    "calls": 6,
+    "cache_hits": 0,
+    "successes": 6,
+    "failures": 0,
+    "last_error_code": null
+  },
+  "results": [
+    {
+      "item": "compose:T06",
+      "kind": "cde_opportunity",
+      "category": "dentists",
+      "recipient_scope": "merchant",
+      "language_pref": [
+        "en",
+        "hi"
+      ],
+      "context_summary": {
+        "merchant": "Dr. Meera's Dental Clinic",
+        "owner": "Meera",
+        "trigger_kind": "cde_opportunity",
+        "trigger_payload": {
+          "digest_item_id": "d_2026W17_ida_webinar",
+          "credits": 2,
+          "fee": "free_for_members"
+        },
+        "customer_name": null
+      },
+      "output": {
+        "body": "Dr. Meera, worth a look: IDA Delhi chapter calendar features Digital impressions — 2026 state of the art on 2 May 2026 at 7:00 pm, covering Primescan 2, Trios 5, and CAD/CAM workflow ROI for solo practices (2 credits, free for members). Shall I send you a 2-minute summary of the webinar highlights?",
+        "cta": "binary_yes_no",
+        "rationale": "Dr. Meera is informed about the IDA Delhi digital impressions webinar on 2 May 2026 covering CAD/CAM workflow ROI, and offered a 2-minute summary."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    },
+    {
+      "item": "compose:T07",
+      "kind": "chronic_refill_due",
+      "category": "pharmacies",
+      "recipient_scope": "customer",
+      "language_pref": "hi",
+      "context_summary": {
+        "merchant": "Apollo Health Plus Pharmacy",
+        "owner": "Ramesh",
+        "trigger_kind": "chronic_refill_due",
+        "trigger_payload": {
+          "molecule_list": [
+            "metformin",
+            "atorvastatin",
+            "telmisartan"
+          ],
+          "last_refill": "2026-03-26",
+          "stock_runs_out_iso": "2026-04-28T00:00:00+05:30",
+          "delivery_address_saved": true
+        },
+        "customer_name": "Mr. Sharma"
+      },
+      "output": {
+        "body": "Namaste Mr. Sharma ji! Ramesh from Apollo Health Plus Pharmacy here. Aapki chronic rx metformin, atorvastatin aur telmisartan ki refill due hai kyunki stock 28 April 2026 ko khatam ho raha hai. Kya main morning delivery ke liye order confirm kar doon?",
+        "cta": "binary_confirm_cancel",
+        "rationale": "Namaste Mr. Sharma ji senior citizen greeting used, Ramesh from Apollo Health Plus Pharmacy introduced, chronic refill molecules metformin, atorvastatin, telmisartan and stock run out date 28 April 2026 mentioned along with morning delivery preference."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    },
+    {
+      "item": "reply:commitment_mixed",
+      "kind": "perf_dip",
+      "category": "dentists",
+      "recipient_scope": "merchant",
+      "incoming_message": "Why did calls drop by 50% and what is the first step? Also, let's get started.",
+      "is_commitment": true,
+      "context_summary": {
+        "merchant": "Bharat Dental Care",
+        "trigger_kind": "perf_dip",
+        "trigger_payload": {
+          "metric": "calls",
+          "delta_pct": -0.5,
+          "window": "7d",
+          "vs_baseline": 12
+        }
+      },
+      "output": {
+        "body": "Dr. Bharat, calls are down 50% vs your 12-call baseline while your GBP is unverified. Here is your recovery checklist to verify your Google Business Profile and update clinic details. Reply CONFIRM to proceed.",
+        "cta": "binary_confirm_cancel",
+        "rationale": "Answering the factual question with verified baseline data and delivering the commitment-triggered checklist in the merchant's language."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    },
+    {
+      "item": "compose:T01",
+      "kind": "active_planning_intent",
+      "category": "restaurants",
+      "recipient_scope": "merchant",
+      "language_pref": [
+        "en",
+        "hi",
+        "kn"
+      ],
+      "context_summary": {
+        "merchant": "Mylari South Indian Cafe",
+        "owner": "Suresh",
+        "trigger_kind": "active_planning_intent",
+        "trigger_payload": {
+          "intent_topic": "corporate_bulk_thali_package",
+          "merchant_last_message": "Yes good idea, what would it look like"
+        },
+        "customer_name": null
+      },
+      "output": {
+        "body": "Suresh, for Mylari South Indian Cafe and your corporate bulk thali package interest, I drafted a menu option featuring your Weekday Lunch Thali at ₹149 with bulk packaging and timely noon delivery. Want me to send the complete breakdown over chat?",
+        "cta": "open_ended",
+        "rationale": "Addressed Suresh at Mylari South Indian Cafe regarding the corporate bulk thali package, incorporating the ₹149 Weekday Lunch Thali offer and an open-ended next step."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    },
+    {
+      "item": "compose:T02",
+      "kind": "active_planning_intent",
+      "category": "gyms",
+      "recipient_scope": "merchant",
+      "language_pref": [
+        "en",
+        "ta",
+        "hi"
+      ],
+      "context_summary": {
+        "merchant": "Zen Yoga Studio",
+        "owner": "Padma",
+        "trigger_kind": "active_planning_intent",
+        "trigger_payload": {
+          "intent_topic": "kids_yoga_summer_camp",
+          "merchant_last_message": "Hi I want to add a kids yoga program — what should it look like?"
+        },
+        "customer_name": null
+      },
+      "output": {
+        "body": "Padma, since Zen Yoga Studio is planning your kids yoga summer camp, your active offer First Month at ₹499 is ready to pair with it. Want me to draft the announcement for your members?",
+        "cta": "binary_yes_no",
+        "rationale": "Addressed Padma from Zen Yoga Studio about kids yoga summer camp, incorporating the active offer First Month at ₹499."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    },
+    {
+      "item": "compose:T05",
+      "kind": "category_seasonal",
+      "category": "pharmacies",
+      "recipient_scope": "merchant",
+      "language_pref": [
+        "en",
+        "hi"
+      ],
+      "context_summary": {
+        "merchant": "Apollo Health Plus Pharmacy",
+        "owner": "Ramesh",
+        "trigger_kind": "category_seasonal",
+        "trigger_payload": {
+          "season": "summer_2026",
+          "trends": [
+            "ORS_demand_+40",
+            "sunscreen_demand_+38",
+            "antifungal_demand_+45",
+            "cold_cough_demand_-60"
+          ],
+          "shelf_action_recommended": true
+        },
+        "customer_name": null
+      },
+      "output": {
+        "body": "Ramesh ji, summer demand shift ke mutabik Multi-pharmacy aggregate Apr 2026 data bata raha hai ki ORS aur sunscreen ki demand 40% badh gayi hai jabki cold aur cough ki 60% kam ho gayi hai. Isliye Apollo Health Plus Pharmacy mein counter visibility ke liye ORS aur sunscreen aage rakhein aur cold ki dawaiyan back shelf karein. Kya aapko ye restock checklist chahiye?",
+        "cta": "binary_yes_no",
+        "rationale": "Ramesh from Apollo Health Plus Pharmacy is advised on summer demand trends where ORS and sunscreen are up 40% per Multi-pharmacy aggregate Apr 2026, offering a restock checklist."
+      },
+      "cmd_evals": {
+        "schema_safety_guardrails": true,
+        "context_trigger_alignment": true
+      },
+      "cmd_failures": []
+    }
+  ]
+}

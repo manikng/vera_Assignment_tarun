@@ -1,0 +1,38 @@
+{
+  "best_score": 30,
+  "best_validation_score": 15,
+  "run_number": 11,
+  "target": "Vera AI agent message composition and multi-turn reply prompts",
+  "scope": "4-context message composition across 5 merchant verticals, customer-facing messages, and multi-turn reply handling",
+  "context": "Python 3.10+ stdlib, Gemini 3.5 Flash-Lite, bot.py guardrails & engagement_selector",
+  "max_score": 30,
+  "criteria_count": 5,
+  "batch_size": 6,
+  "validation_items": [
+    "compose:T06",
+    "compose:T07",
+    "reply:commitment_mixed"
+  ],
+  "sampled_items": [
+    "compose:T01",
+    "compose:T02",
+    "compose:T05",
+    "compose:T09",
+    "compose:T11",
+    "compose:T13",
+    "compose:T16",
+    "compose:T18",
+    "compose:T20",
+    "compose:T21",
+    "compose:T22",
+    "compose:T24",
+    "compose:T26",
+    "compose:T28",
+    "compose:T30",
+    "reply:commitment_hindi",
+    "reply:curious_ask",
+    "reply:customer_slot_choice"
+  ],
+  "item_failures": {},
+  "plateau_counter": 1
+}
