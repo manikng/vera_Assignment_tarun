@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+expanded/
+.autoresearch/
+LLM_API_KEY.txt
